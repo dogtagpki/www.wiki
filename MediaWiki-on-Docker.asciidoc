@@ -1,0 +1,25 @@
+= Pulling MediaWiki Image =
+
+To pull MediaWiki image:
+
+----
+$ docker pull mediawiki
+----
+
+= Running MediaWiki Container =
+
+To run MediaWiki container:
+
+----
+$ docker run -p 8080:80 --link mysql-server:mysql mediawiki
+----
+
+To verify, open http://localhost:8080.
+
+= References =
+
+* link:MediaWiki[MediaWiki]
+* link:https://www.dogtagpki.org/wiki/Docker[Docker]
+* link:https://github.com/dogtagpki/pki/wiki/MySQL-on-Docker[MySQL on Docker]
+* link:https://github.com/wikimedia/mediawiki-docker[MediaWiki Docker Source Repository]
+* link:https://hub.docker.com/_/mediawiki/[MediaWiki Docker Image Repository]
