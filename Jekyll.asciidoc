@@ -1,0 +1,9 @@
+= Installation =
+
+----
+$ dnf install ruby ruby-devel openssl-devel redhat-rpm-config gcc-c++ @development-tools
+----
+
+= See Also =
+
+* link:https://jekyllrb.com/docs/installation/[Jekyll Installation]
