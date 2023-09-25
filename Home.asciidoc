@@ -1,5 +1,9 @@
 Welcome to the wiki for www.dogtagpki.org!
 
+= Configuration =
+
+* link:disabling-pages-build-deployment[Disabling pages-build-deployment]
+
 = See Also =
 
 * link:https://github.blog/changelog/2021-12-16-github-pages-using-github-actions-for-builds-and-deployments-for-public-repositories/[GitHub Pages: using GitHub Actions for builds and deployments for public repositories]
