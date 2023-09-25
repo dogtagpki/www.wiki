@@ -1,0 +1,8 @@
+= Disabling Pages Build and Deployment =
+
+* Go to Settings -> Pages
+* Under Source select GitHub Actions
+
+= See Also =
+
+* link:https://stackoverflow.com/questions/72079903/do-i-need-the-pages-build-deployment-github-action-when-i-have-another-action-f[]
