@@ -5,6 +5,7 @@ Welcome to the wiki for www.dogtagpki.org!
 * link:https://github.blog/changelog/2021-12-16-github-pages-using-github-actions-for-builds-and-deployments-for-public-repositories/[GitHub Pages: using GitHub Actions for builds and deployments for public repositories]
 * link:https://github.com/actions/deploy-pages[actions/deploy-pages]
 * link:https://github.com/actions/jekyll-build-pages[actions/jekyll-build-pages]
+* link:https://github.com/peaceiris/actions-gh-pages[peaceiris/actions-gh-pages]
 * link:https://www.sphinx-doc.org/en/master/tutorial/deploying.html[Deploying a Sphinx project online]
 * link:https://marcomadera.com/blog/github-pages[Cómo publicar tu sitio web con GitHub Pages]
 * link:https://coderefinery.github.io/documentation/gh_workflow/[Deploying Sphinx documentation to GitHub Page]
