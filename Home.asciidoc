@@ -2,7 +2,7 @@ Welcome to the wiki for www.dogtagpki.org!
 
 = Configuration =
 
-* link:disabling-pages-build-deployment[Disabling pages-build-deployment]
+* link:Disabling-Pages-Build-and-Deployment[Disabling Pages Build and Deployment]
 
 = See Also =
 
