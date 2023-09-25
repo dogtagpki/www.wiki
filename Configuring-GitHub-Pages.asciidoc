@@ -1,0 +1,13 @@
+= Configuring Build and Deployment Source =
+
+* Go to *Settings* -> *Pages*
+* Under *Source* select *GitHub Actions*
+
+= Configuring Custom Domain =
+
+* Go to *Setting* -> *Pages*
+* Under *Custom Domain* enter the custom domain, e.g. `www.demo.dogtagpki.org`.
+
+= See Also =
+
+* link:https://stackoverflow.com/questions/72079903/do-i-need-the-pages-build-deployment-github-action-when-i-have-another-action-f[]
